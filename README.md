@@ -8,7 +8,7 @@ Some things I've worked on recently:
 
 - Fine-tuning Qwen2.5-7B with SFT and GRPO to catch Japanese PII. F1 went from 46% to 98%.
 - A RAG chatbot that new joiners use to understand the codebase. Onboarding went from 6 weeks to 4.
-- Teaching Qwen3-VL-8B to read flowchart images and write Mermaid code. F1 went from 30% to 97%.
+- Fine-tuning Qwen3-VL-8B to read flowchart images and write Mermaid code. F1 went from 30% to 97%.
 
 Before ML, I spent about 3.5 years as a data engineer working on healthcare ETL pipelines.
 
